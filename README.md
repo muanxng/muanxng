@@ -41,7 +41,7 @@
   - <a href="https://www.instagram.com/muanxng">Instagram</a>
   - <a href="https://www.discord.com/users/527440473510510602">Discord</a>
   - <a href="https://www.linkedin.com/in/kasidis-chayachawalit-93b1a5199/">LinkedIn</a>
-  - <a href="mail-to:meaningkasidis@gmail.com">Email me</a>
+  - <a href="mailto:meaningkasidis@gmail.com">Email me</a>
 
 </div>
 
