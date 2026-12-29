@@ -4,7 +4,7 @@
 </h1>
 
 <h4 align="left">
-  I am Kasidis Chayachawalit, a sophomore Computer Engineering (CP) student at Chulalongkorn University.
+  I am Kasidis Chayachawalit, a sophomore Computer Engineering (CP) student at Chulalongkorn University. Currently studying Game Development and Competitive Programming.
 </h4>
 
 <h2 align="center">
@@ -13,7 +13,9 @@
 </h2>
 
 <div align="left">
-  
+  - Game Development
+  - Competitive Programming
+  - Full-Stack Development
 </div>
 
 <h2 align="center">
