@@ -12,13 +12,13 @@
   Interests
 </h2>
 
-<div align="left">
+<h4 align="left">
 
   - Game Development
   - Competitive Programming
   - Full-Stack Development
 
-</div>
+</h4>
 
 <h2 align="center">
   <img src="https://github.com/muanxng/assets/blob/main/hertasticker2.png" height="100" align="absmiddle">
