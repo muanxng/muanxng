@@ -13,9 +13,11 @@
 </h2>
 
 <div align="left">
+
   - Game Development
   - Competitive Programming
   - Full-Stack Development
+  
 </div>
 
 <h2 align="center">
