@@ -41,7 +41,12 @@
   - <a href="https://www.instagram.com/muanxng">Instagram</a>
   - <a href="https://www.discord.com/users/527440473510510602">Discord</a>
   - <a href="https://www.linkedin.com/in/kasidis-chayachawalit-93b1a5199/">LinkedIn</a>
-  - <a href="mailto:meaningkasidis@gmail.com">Email me</a>
+  - <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" href="mailt0:meaningkasidis@gmail.com">
+
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meaningkasidis@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_USER_ID)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/your_username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR_HANDLE)
 
 </div>
 
